@@ -1,0 +1,4 @@
+# Paths are relative to the project root (pyspark-medallion-pipeline/)
+# ✅ FIX: was '../output/silver' and '../output/gold' — '../' escapes the project root.
+input_path: data/silver/transactions
+output_path: data/gold/transactions_agg

@@ -1,0 +1,5 @@
+# Paths are relative to the project root (pyspark-medallion-pipeline/)
+# ✅ FIX: was '../data/transactions.csv' and '../output/bronze' — '../' goes
+#         outside the project root when Python runs from project root via -m.
+input_path: data/raw/transactions.csv
+output_path: data/bronze/transactions

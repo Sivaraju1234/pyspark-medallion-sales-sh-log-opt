@@ -1,0 +1,12 @@
+# Paths are relative to the project root (pyspark-medallion-pipeline/)
+# ✅ FIX: was absolute placeholder '/path/to/bronze' — must be relative like the other configs.
+input_path: data/bronze/transactions
+output_path: data/silver/transactions
+
+dq_checks:
+  not_null:
+    - transaction_id
+    - user_id
+    - amount
+  unique:
+    - transaction_id
